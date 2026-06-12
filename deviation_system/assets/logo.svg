@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Outer oval ring -->
+  <ellipse cx="60" cy="62" rx="52" ry="46" 
+           fill="none" stroke="#8a8a8a" stroke-width="7"
+           transform="rotate(-15 60 62)"/>
+  <!-- Z letter -->
+  <text x="50%" y="72" 
+        font-family="Arial Black, Arial, sans-serif" 
+        font-size="52" font-weight="900"
+        fill="#00aacc" 
+        text-anchor="middle"
+        dominant-baseline="middle">Z</text>
+  <!-- Arrow tick on Z -->
+  <line x1="74" y1="44" x2="84" y2="36" stroke="#00aacc" stroke-width="4" stroke-linecap="round"/>
+  <line x1="76" y1="36" x2="84" y2="36" stroke="#00aacc" stroke-width="4" stroke-linecap="round"/>
+  <line x1="84" y1="36" x2="84" y2="44" stroke="#00aacc" stroke-width="4" stroke-linecap="round"/>
+</svg>
